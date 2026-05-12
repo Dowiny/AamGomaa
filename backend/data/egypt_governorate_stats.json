@@ -1,0 +1,74 @@
+{
+  "Beheira": {
+    "share_pct": 20, "dominant_crops": ["wheat", "maize", "cotton"],
+    "avg_yield_ton_per_fed": 2.8, "avg_farmscore": 71, "aridity_index": 0.15,
+    "region": "delta", "water_source": "nile_canal",
+    "appreciation_cagr_pct": 8.5,
+    "lat": 30.85, "lon": 30.34,
+    "notes": "Nile Delta, high fertility. Strong appreciation. Wheat + cotton mix."
+  },
+  "Kafr El-Sheikh": {
+    "share_pct": 15, "dominant_crops": ["rice", "wheat"],
+    "avg_yield_ton_per_fed": 4.2, "avg_farmscore": 68, "aridity_index": 0.18,
+    "region": "delta", "water_source": "nile_canal",
+    "appreciation_cagr_pct": 7.8,
+    "lat": 31.31, "lon": 30.80,
+    "notes": "Delta, rice belt. Waterlogged risk in low areas."
+  },
+  "Fayyum": {
+    "share_pct": 12, "dominant_crops": ["vegetables", "citrus", "olives"],
+    "avg_yield_ton_per_fed": 1.8, "avg_farmscore": 63, "aridity_index": 0.08,
+    "region": "valley", "water_source": "nile_canal",
+    "appreciation_cagr_pct": 6.8,
+    "lat": 29.30, "lon": 30.84,
+    "notes": "Depression oasis. Diverse cropping. Citrus exports."
+  },
+  "Minya": {
+    "share_pct": 12, "dominant_crops": ["sugarcane", "wheat", "maize"],
+    "avg_yield_ton_per_fed": 35.0, "avg_farmscore": 58, "aridity_index": 0.06,
+    "region": "valley", "water_source": "nile_canal",
+    "appreciation_cagr_pct": 6.5,
+    "lat": 28.09, "lon": 30.75,
+    "notes": "Upper Egypt, canal irrigation. Sugarcane processing nearby."
+  },
+  "Sharqia": {
+    "share_pct": 10, "dominant_crops": ["cotton", "maize", "wheat"],
+    "avg_yield_ton_per_fed": 1.1, "avg_farmscore": 65, "aridity_index": 0.14,
+    "region": "delta", "water_source": "nile_canal",
+    "appreciation_cagr_pct": 8.0,
+    "lat": 30.58, "lon": 31.50,
+    "notes": "Eastern Delta. Historical cotton heartland."
+  },
+  "Sohag": {
+    "share_pct": 8, "dominant_crops": ["wheat", "vegetables", "sorghum"],
+    "avg_yield_ton_per_fed": 2.5, "avg_farmscore": 52, "aridity_index": 0.04,
+    "region": "valley", "water_source": "nile_canal",
+    "appreciation_cagr_pct": 5.8,
+    "lat": 26.55, "lon": 31.69,
+    "notes": "Upper Egypt, limited water in summer. Lower scores."
+  },
+  "Assiut": {
+    "share_pct": 8, "dominant_crops": ["sugarcane", "clover", "wheat"],
+    "avg_yield_ton_per_fed": 32.0, "avg_farmscore": 55, "aridity_index": 0.05,
+    "region": "valley", "water_source": "nile_canal",
+    "appreciation_cagr_pct": 5.6,
+    "lat": 27.18, "lon": 31.18,
+    "notes": "Upper Egypt. Sugarcane + clover rotation."
+  },
+  "New Valley": {
+    "share_pct": 8, "dominant_crops": ["dates", "olives", "wheat", "alfalfa"],
+    "avg_yield_ton_per_fed": 0.6, "avg_farmscore": 44, "aridity_index": 0.02,
+    "region": "reclaimed_desert", "water_source": "groundwater",
+    "appreciation_cagr_pct": 7.2,
+    "lat": 22.98, "lon": 31.65,
+    "notes": "Desert reclamation (Toshka). High groundwater risk, low data confidence, lower scores but appreciation upside."
+  },
+  "Suez Canal Zone": {
+    "share_pct": 7, "dominant_crops": ["mixed", "vegetables", "fruits"],
+    "avg_yield_ton_per_fed": 1.5, "avg_farmscore": 48, "aridity_index": 0.06,
+    "region": "reclaimed_desert", "water_source": "mixed",
+    "appreciation_cagr_pct": 9.5,
+    "lat": 30.45, "lon": 32.30,
+    "notes": "Reclaimed land, newer. Logistics advantage (port proximity). Higher appreciation."
+  }
+}

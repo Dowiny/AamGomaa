@@ -1,0 +1,112 @@
+[
+  {
+    "module": "thesis",
+    "content_json": {
+      "text": "This investment thesis presents an attractive opportunity for investors seeking exposure to Egyptian farmland, particularly those targeting wheat production in the Beheira governorate. The Beheira Wheat Cooperative #01 land listing boasts a primary strength in its high water availability score, which is crucial for wheat cultivation, and a relatively low asking price per feddan. However, investors should be aware of key risk factors, including a high composite risk band due to subpar soil quality and operational efficiency, as well as a relatively low document completeness percentage. This investment is best suited for risk-tolerant investors or those with experience in agricultural operations, who can navigate the potential challenges and capitalize on the land's growth potential."
+    },
+    "llm_provider": "groq",
+    "llm_model": "llama-3.1-8b-instant",
+    "prompt_version": "v0.1",
+    "listing_id": "75011904-2604-4c00-9906-0ae377ec553a",
+    "doc_hash": "no_docs",
+    "generated_at": "2026-05-11T23:52:03.450189+00:00"
+  },
+  {
+    "module": "red_flags",
+    "content_json": {
+      "flags": [
+        {
+          "flag": "Boundary disputes",
+          "severity": "low",
+          "detail": "No information available, but the lack of secondary crops may indicate limited land use, reducing the likelihood of disputes."
+        },
+        {
+          "flag": "Yield decline trends",
+          "severity": "medium",
+          "detail": "The projected yield range is 1.89-5.88 tons per feddan, which may indicate some volatility in crop yields."
+        },
+        {
+          "flag": "Water access uncertainty",
+          "severity": "low",
+          "detail": "The farm is located in the Beheira governorate, which generally has access to water resources, but specific details are not provided."
+        },
+        {
+          "flag": "Scoring anomalies",
+          "severity": "high",
+          "detail": "The composite score is 62.07, and the standard deviation is 6.1, which may indicate some variability in the sub-scores. The operational sub-score is 50.33, which is significantly lower than the other sub-scores."
+        },
+        {
+          "flag": "Unusual lease terms",
+          "severity": "low",
+          "detail": "The current annual lease is not specified, which may indicate that the farm is not currently leased or that the lease terms are not publicly available."
+        }
+      ]
+    },
+    "llm_provider": "groq",
+    "llm_model": "llama-3.1-8b-instant",
+    "prompt_version": "v0.1",
+    "listing_id": "75011904-2604-4c00-9906-0ae377ec553a",
+    "doc_hash": "no_docs",
+    "generated_at": "2026-05-11T23:52:04.625544+00:00"
+  },
+  {
+    "module": "comparables",
+    "content_json": {
+      "text": "The Beheira Wheat Cooperative #01 listing appears to be fairly priced relative to its peers on FarmScore, as its score of 62.07 is comparable to the average score of its comparables. However, in terms of asking price per feddan, the listing is below-average, with an asking price of 170,000 EGP per feddan, significantly lower than the average of its comparables, which is around 148,000 EGP per feddan. Additionally, the listing's yield history is not provided, making it difficult to assess its performance in this regard.",
+      "comps": [
+        {
+          "name": "Beheira Cotton Cooperative #02",
+          "governorate": "Beheira",
+          "primary_crop": "cotton",
+          "land_size_feddan": 31.8,
+          "asking_price_egp_per_feddan": 151000
+        },
+        {
+          "name": "Beheira Cotton Fields #03",
+          "governorate": "Beheira",
+          "primary_crop": "cotton",
+          "land_size_feddan": 58.6,
+          "asking_price_egp_per_feddan": 142000
+        },
+        {
+          "name": "Kafr El-Sheikh Wheat Plots #05",
+          "governorate": "Kafr El-Sheikh",
+          "primary_crop": "wheat",
+          "land_size_feddan": 59.1,
+          "asking_price_egp_per_feddan": 149000
+        }
+      ]
+    },
+    "llm_provider": "groq",
+    "llm_model": "llama-3.1-8b-instant",
+    "prompt_version": "v0.1",
+    "listing_id": "75011904-2604-4c00-9906-0ae377ec553a",
+    "doc_hash": "no_docs",
+    "generated_at": "2026-05-11T23:52:05.695115+00:00"
+  },
+  {
+    "module": "recommendations",
+    "content_json": {
+      "recommendations": [
+        {
+          "recommendation": "Obtain a property survey (D4_property_survey) to provide a detailed map of the land's boundaries and features.",
+          "impact": "This is expected to improve the soil sub-score by 10-15 points, reducing investor risk and increasing confidence in the land's potential."
+        },
+        {
+          "recommendation": "Conduct a soil map analysis (D5_soil_map) to identify the soil type, fertility, and potential for crop yield improvement.",
+          "impact": "This is expected to improve the soil sub-score by 15-20 points, providing investors with a better understanding of the land's agricultural potential and increasing its attractiveness."
+        },
+        {
+          "recommendation": "Provide documentation of the owner's identity (D8_owner_identity) and an active use declaration (D9_active_use_declaration) to demonstrate the land's current use and the owner's commitment to its maintenance.",
+          "impact": "This is expected to improve the legal sub-score by 5-10 points, increasing investor confidence in the land's ownership and use status, and reducing the risk of disputes or complications."
+        }
+      ]
+    },
+    "llm_provider": "groq",
+    "llm_model": "llama-3.1-8b-instant",
+    "prompt_version": "v0.1",
+    "listing_id": "75011904-2604-4c00-9906-0ae377ec553a",
+    "doc_hash": "no_docs",
+    "generated_at": "2026-05-11T23:52:10.935603+00:00"
+  }
+]

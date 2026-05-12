@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+
+  body {
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: "DM Serif Display", "Playfair Display", serif;
+    font-weight: 400;
+    letter-spacing: -0.01em;
+    color: theme("colors.ink");
+  }
+
+  .numeric {
+    font-family: "DM Mono", "IBM Plex Mono", ui-monospace, monospace;
+    font-feature-settings: "tnum";
+    letter-spacing: -0.02em;
+  }
+}
+
+@layer components {
+  .surface {
+    @apply bg-surface rounded-card shadow-soft border border-line;
+  }
+  .surface-elevated {
+    @apply bg-surface rounded-card shadow-card border border-line;
+  }
+  .container-narrow {
+    @apply max-w-5xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+  .container-wide {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-md px-4 py-2
+           text-sm font-medium transition focus:outline-none focus-visible:ring-2
+           focus-visible:ring-primary focus-visible:ring-offset-2 disabled:opacity-50
+           disabled:cursor-not-allowed;
+  }
+  .btn-primary {
+    @apply btn bg-primary text-white hover:bg-primary-600 active:bg-primary-800;
+  }
+  .btn-accent {
+    @apply btn bg-accent text-white hover:bg-accent-600;
+  }
+  .btn-ghost {
+    @apply btn bg-transparent text-ink border border-line hover:bg-bg;
+  }
+  .input {
+    @apply w-full rounded-md border border-line bg-surface px-3 py-2 text-sm
+           focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary
+           placeholder:text-mute;
+  }
+  .badge {
+    @apply inline-flex items-center gap-1 rounded-full px-2.5 py-0.5
+           text-xs font-medium;
+  }
+  .badge-risk-low { @apply bg-risk-low/10 text-risk-low; }
+  .badge-risk-moderate { @apply bg-risk-moderate/15 text-risk-moderate; }
+  .badge-risk-high { @apply bg-risk-high/15 text-risk-high; }
+  .badge-risk-speculative { @apply bg-risk-speculative/15 text-risk-speculative; }
+}

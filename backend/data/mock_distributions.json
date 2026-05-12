@@ -1,0 +1,83 @@
+[
+  {
+    "listing_id": "75011904-2604-4c00-9906-0ae377ec553a",
+    "investor_id": "6993ded4-4fca-4961-b7c1-0e25887b65a9",
+    "amount_egp": 4000,
+    "distribution_type": "yield",
+    "period": "Q4 2024",
+    "paid_at": "2026-02-27T23:50:27.789950+00:00",
+    "annual_yield_realized_pct": 8.33
+  },
+  {
+    "listing_id": "75011904-2604-4c00-9906-0ae377ec553a",
+    "investor_id": "6993ded4-4fca-4961-b7c1-0e25887b65a9",
+    "amount_egp": 23100,
+    "distribution_type": "appreciation",
+    "period": "Q1 2023",
+    "paid_at": "2026-01-01T23:50:27.790020+00:00",
+    "annual_yield_realized_pct": 8.33
+  },
+  {
+    "listing_id": "dca97d61-600d-4a33-84ff-555f51b576a9",
+    "investor_id": "90b5cf5d-25f2-4ca7-8e90-88845decc3ba",
+    "amount_egp": 20700,
+    "distribution_type": "yield",
+    "period": "Q3 2024",
+    "paid_at": "2026-03-29T23:50:27.790081+00:00",
+    "annual_yield_realized_pct": 7.49
+  },
+  {
+    "listing_id": "dca97d61-600d-4a33-84ff-555f51b576a9",
+    "investor_id": "8cfac9de-49c8-4747-be5b-e74bf177c02b",
+    "amount_egp": 21900,
+    "distribution_type": "yield",
+    "period": "Q1 2023",
+    "paid_at": "2025-12-26T23:50:27.790132+00:00",
+    "annual_yield_realized_pct": 7.49
+  },
+  {
+    "listing_id": "dca97d61-600d-4a33-84ff-555f51b576a9",
+    "investor_id": "8cfac9de-49c8-4747-be5b-e74bf177c02b",
+    "amount_egp": 14800,
+    "distribution_type": "yield",
+    "period": "Q1 2022",
+    "paid_at": "2025-10-10T23:50:27.790179+00:00",
+    "annual_yield_realized_pct": 7.49
+  },
+  {
+    "listing_id": "dca97d61-600d-4a33-84ff-555f51b576a9",
+    "investor_id": "3a166671-44eb-48ec-8d4f-27f709f10e0a",
+    "amount_egp": 22400,
+    "distribution_type": "appreciation",
+    "period": "Q4 2021",
+    "paid_at": "2025-06-12T23:50:27.790227+00:00",
+    "annual_yield_realized_pct": 7.49
+  },
+  {
+    "listing_id": "9e25d1d1-1516-4df0-b126-ed0d5c82cb27",
+    "investor_id": "c3222166-6ced-48d4-9bce-c880c96582f4",
+    "amount_egp": 13100,
+    "distribution_type": "yield",
+    "period": "Q1 2024",
+    "paid_at": "2026-03-22T23:50:27.790282+00:00",
+    "annual_yield_realized_pct": 7.6
+  },
+  {
+    "listing_id": "9e25d1d1-1516-4df0-b126-ed0d5c82cb27",
+    "investor_id": "ee60a2c6-6a61-4b4b-aa48-e22e29e00b4d",
+    "amount_egp": 15800,
+    "distribution_type": "yield",
+    "period": "Q1 2023",
+    "paid_at": "2026-04-06T23:50:27.790328+00:00",
+    "annual_yield_realized_pct": 7.6
+  },
+  {
+    "listing_id": "9e25d1d1-1516-4df0-b126-ed0d5c82cb27",
+    "investor_id": "90b5cf5d-25f2-4ca7-8e90-88845decc3ba",
+    "amount_egp": 8500,
+    "distribution_type": "yield",
+    "period": "Q1 2022",
+    "paid_at": "2025-10-30T23:50:27.790375+00:00",
+    "annual_yield_realized_pct": 7.6
+  }
+]

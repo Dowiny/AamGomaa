@@ -1,0 +1,36 @@
+fastapi>=0.110.0
+uvicorn[standard]>=0.27.0
+pydantic>=2.6.0
+pydantic-settings>=2.2.0
+python-dotenv>=1.0.0
+python-multipart>=0.0.9
+
+httpx>=0.27.0
+requests>=2.31.0
+
+supabase>=2.4.0
+
+# ML / Numerics
+numpy>=1.26.0
+scipy>=1.12.0
+pandas>=2.2.0
+scikit-learn>=1.4.0
+river>=0.21.0
+
+# LLM clients
+google-generativeai>=0.5.0
+groq>=0.5.0
+
+# OCR + PDF
+# python-bidi 0.5+ is Rust-based and fails to build on Windows + Python 3.13
+# without a properly configured MSVC + Windows SDK. Older 0.4.x is pure Python
+# and easyocr works fine with it.
+python-bidi<0.5
+easyocr>=1.7.1
+pdfplumber>=0.10.0
+pypdfium2>=4.27.0
+Pillow>=10.2.0
+
+# Utilities
+rich>=13.7.0
+orjson>=3.9.0

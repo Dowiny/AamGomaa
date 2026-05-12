@@ -1,0 +1,262 @@
+[
+  {
+    "user_id": "adfd230d-15cc-4d7f-9e7b-cb5a85ae5bf4",
+    "email": "ali.soliman@example.com",
+    "phone": "+201368364696",
+    "full_name": "Ali Soliman",
+    "role": "landowner",
+    "kyc_status": "pending",
+    "governorate": "Beheira",
+    "listing_ids": [
+      "75011904-2604-4c00-9906-0ae377ec553a"
+    ],
+    "created_at": "2026-03-17T23:50:27.783737+00:00"
+  },
+  {
+    "user_id": "488c193b-dd62-4478-816b-2da9cd9c1f0f",
+    "email": "nadia.soliman@example.com",
+    "phone": "+201879969890",
+    "full_name": "Nadia Soliman",
+    "role": "landowner",
+    "kyc_status": "verified",
+    "governorate": "Beheira",
+    "listing_ids": [
+      "dca97d61-600d-4a33-84ff-555f51b576a9"
+    ],
+    "created_at": "2025-12-24T23:50:27.783822+00:00"
+  },
+  {
+    "user_id": "42a2c993-67b9-4ac5-a881-df04ca605eb1",
+    "email": "sameh.elmasry@example.com",
+    "phone": "+201480968592",
+    "full_name": "Sameh El-Masry",
+    "role": "landowner",
+    "kyc_status": "verified",
+    "governorate": "Beheira",
+    "listing_ids": [
+      "9e25d1d1-1516-4df0-b126-ed0d5c82cb27"
+    ],
+    "created_at": "2025-12-30T23:50:27.783889+00:00"
+  },
+  {
+    "user_id": "9794f6c6-cd30-47d6-b171-966ede2495b4",
+    "email": "ali.elkhouly@example.com",
+    "phone": "+201368001958",
+    "full_name": "Ali El-Khouly",
+    "role": "landowner",
+    "kyc_status": "verified",
+    "governorate": "Kafr El-Sheikh",
+    "listing_ids": [
+      "c89795d5-6ef2-4863-bf99-338b771ea209"
+    ],
+    "created_at": "2025-11-11T23:50:27.783960+00:00"
+  },
+  {
+    "user_id": "0a0ef8fe-76f1-4323-ab90-b421f5a3d9e5",
+    "email": "sameh.elkhateeb@example.com",
+    "phone": "+201679671078",
+    "full_name": "Sameh El-Khateeb",
+    "role": "landowner",
+    "kyc_status": "verified",
+    "governorate": "Kafr El-Sheikh",
+    "listing_ids": [
+      "c595566a-1c46-4d9e-94f7-96fc20f9e417"
+    ],
+    "created_at": "2025-06-09T23:50:27.784025+00:00"
+  },
+  {
+    "user_id": "c42b630c-b1d1-4559-8579-dda037b26f92",
+    "email": "aya.elmasry@example.com",
+    "phone": "+201627853114",
+    "full_name": "Aya El-Masry",
+    "role": "landowner",
+    "kyc_status": "pending",
+    "governorate": "Kafr El-Sheikh",
+    "listing_ids": [
+      "2c2150b1-d839-4fc4-8203-b4c9881584d8"
+    ],
+    "created_at": "2026-01-09T23:50:27.784087+00:00"
+  },
+  {
+    "user_id": "6a78a7b0-1dc4-485e-b425-4a6ea48e3dff",
+    "email": "tamer.elnaggar@example.com",
+    "phone": "+201974934465",
+    "full_name": "Tamer El-Naggar",
+    "role": "landowner",
+    "kyc_status": "pending",
+    "governorate": "Fayyum",
+    "listing_ids": [
+      "f193e604-9b27-4516-9037-c3f5549dfc89"
+    ],
+    "created_at": "2025-06-24T23:50:27.784149+00:00"
+  },
+  {
+    "user_id": "5d09819c-da1d-4b07-bbaf-0b2747004f50",
+    "email": "hassan.elbanna@example.com",
+    "phone": "+201989909972",
+    "full_name": "Hassan El-Banna",
+    "role": "landowner",
+    "kyc_status": "verified",
+    "governorate": "Fayyum",
+    "listing_ids": [
+      "ff0f94f6-35a3-4a9b-aa4c-98d6e22d68e7"
+    ],
+    "created_at": "2025-07-01T23:50:27.784213+00:00"
+  },
+  {
+    "user_id": "69d817a2-0cc1-4000-a117-355b97009f6f",
+    "email": "omar.eldemerdash@example.com",
+    "phone": "+201476261292",
+    "full_name": "Omar El-Demerdash",
+    "role": "landowner",
+    "kyc_status": "verified",
+    "governorate": "Minya",
+    "listing_ids": [
+      "a542e67e-63ab-44d3-844c-9b1e5c6f8beb"
+    ],
+    "created_at": "2025-05-20T23:50:27.784274+00:00"
+  },
+  {
+    "user_id": "032a9e18-c435-4c43-a06d-358835f957cf",
+    "email": "mariam.elkhouly@example.com",
+    "phone": "+201640811522",
+    "full_name": "Mariam El-Khouly",
+    "role": "landowner",
+    "kyc_status": "pending",
+    "governorate": "Minya",
+    "listing_ids": [
+      "352a6e15-b365-4c72-8f07-4135df6bc0ed"
+    ],
+    "created_at": "2026-01-05T23:50:27.784335+00:00"
+  },
+  {
+    "user_id": "61eab9f2-1234-40a4-bedb-2276ba5b119e",
+    "email": "karim.elsayed@example.com",
+    "phone": "+201342349127",
+    "full_name": "Karim El-Sayed",
+    "role": "landowner",
+    "kyc_status": "verified",
+    "governorate": "Sharqia",
+    "listing_ids": [
+      "5075dc94-4e21-485d-9ad5-9d52a84ef587"
+    ],
+    "created_at": "2025-08-16T23:50:27.784396+00:00"
+  },
+  {
+    "user_id": "5c0d2f07-0a03-44ab-b5dc-f58fd1a3a138",
+    "email": "khaled.elhussein@example.com",
+    "phone": "+201164976721",
+    "full_name": "Khaled El-Hussein",
+    "role": "landowner",
+    "kyc_status": "pending",
+    "governorate": "Sharqia",
+    "listing_ids": [
+      "1cc801a5-8668-4515-b8d5-914d6fa68aa0"
+    ],
+    "created_at": "2025-10-18T23:50:27.784457+00:00"
+  },
+  {
+    "user_id": "813fdb47-35e4-4e90-9d09-7d809921f8d6",
+    "email": "youssef.elnaggar@example.com",
+    "phone": "+201898755837",
+    "full_name": "Youssef El-Naggar",
+    "role": "landowner",
+    "kyc_status": "verified",
+    "governorate": "Sohag",
+    "listing_ids": [
+      "b98106c9-bb75-470e-871c-58fae85506a7"
+    ],
+    "created_at": "2026-02-08T23:50:27.784519+00:00"
+  },
+  {
+    "user_id": "6d83644e-f25e-408a-a520-7fbb37491f0c",
+    "email": "sayed.eldemerdash@example.com",
+    "phone": "+201174125854",
+    "full_name": "Sayed El-Demerdash",
+    "role": "landowner",
+    "kyc_status": "verified",
+    "governorate": "Assiut",
+    "listing_ids": [
+      "bc0ce98a-1334-4a84-b418-e2c3072553fe"
+    ],
+    "created_at": "2025-11-06T23:50:27.784581+00:00"
+  },
+  {
+    "user_id": "afee3947-ffe3-4728-bde0-9062f662edb2",
+    "email": "wael.elsayed@example.com",
+    "phone": "+201885445942",
+    "full_name": "Wael El-Sayed",
+    "role": "landowner",
+    "kyc_status": "verified",
+    "governorate": "New Valley",
+    "listing_ids": [
+      "88cc9d50-da49-49a3-9b94-bddb9f24b6b8"
+    ],
+    "created_at": "2025-07-13T23:50:27.784643+00:00"
+  },
+  {
+    "user_id": "e2da6ea5-e90a-40dd-89ba-18198a024d17",
+    "email": "yasmine.elmasry@example.com",
+    "phone": "+201976396032",
+    "full_name": "Yasmine El-Masry",
+    "role": "landowner",
+    "kyc_status": "verified",
+    "governorate": "Suez Canal Zone",
+    "listing_ids": [
+      "2151a406-52c7-4748-974f-4f85e9a9dda2"
+    ],
+    "created_at": "2025-10-07T23:50:27.784708+00:00"
+  },
+  {
+    "user_id": "e5d09605-4886-4871-85d1-2b371c65226a",
+    "email": "tarek.elsawy@example.com",
+    "phone": "+201867819656",
+    "full_name": "Tarek El-Sawy",
+    "role": "landowner",
+    "kyc_status": "verified",
+    "governorate": "Assiut",
+    "listing_ids": [
+      "b231184a-ac3a-4571-9acd-6546c854d76b"
+    ],
+    "created_at": "2025-08-13T23:50:27.784769+00:00"
+  },
+  {
+    "user_id": "46aca5fc-4467-45ef-8230-579479d6a789",
+    "email": "tarek.elsherif@example.com",
+    "phone": "+201223056042",
+    "full_name": "Tarek El-Sherif",
+    "role": "landowner",
+    "kyc_status": "verified",
+    "governorate": "New Valley",
+    "listing_ids": [
+      "76cab96d-035c-407c-add6-0cac664f3617"
+    ],
+    "created_at": "2025-06-06T23:50:27.784832+00:00"
+  },
+  {
+    "user_id": "845ddd3a-5ed4-4063-bfc5-2a604cc83d04",
+    "email": "youssef.elsawy@example.com",
+    "phone": "+201390404577",
+    "full_name": "Youssef El-Sawy",
+    "role": "landowner",
+    "kyc_status": "pending",
+    "governorate": "Fayyum",
+    "listing_ids": [
+      "6efea85d-9b66-44f0-b251-d330b6bdb783"
+    ],
+    "created_at": "2025-09-05T23:50:27.784893+00:00"
+  },
+  {
+    "user_id": "67ca76d1-45c8-4489-a9c4-fda1c24867f3",
+    "email": "ibrahim.abdelrahman@example.com",
+    "phone": "+201849259909",
+    "full_name": "Ibrahim Abdel-Rahman",
+    "role": "landowner",
+    "kyc_status": "pending",
+    "governorate": "Kafr El-Sheikh",
+    "listing_ids": [
+      "5967f494-b0f2-4c66-b33c-32f1064945bd"
+    ],
+    "created_at": "2025-09-19T23:50:27.784958+00:00"
+  }
+]

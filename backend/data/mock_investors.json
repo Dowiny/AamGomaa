@@ -1,0 +1,162 @@
+[
+  {
+    "user_id": "8cfac9de-49c8-4747-be5b-e74bf177c02b",
+    "email": "fatma.elhussein@example.com",
+    "phone": "+201939901073",
+    "full_name": "Fatma El-Hussein",
+    "role": "investor",
+    "kyc_status": "verified",
+    "investor_classification": "retail",
+    "risk_profile_json": {
+      "horizon_years": 3,
+      "risk_tolerance": "balanced",
+      "target_annual_return_pct": 15,
+      "liquidity_need": "none"
+    },
+    "created_at": "2025-03-24T23:50:27.785084+00:00"
+  },
+  {
+    "user_id": "3a166671-44eb-48ec-8d4f-27f709f10e0a",
+    "email": "hossam.elmasry@example.com",
+    "phone": "+201723890611",
+    "full_name": "Hossam El-Masry",
+    "role": "investor",
+    "kyc_status": "verified",
+    "investor_classification": "retail",
+    "risk_profile_json": {
+      "horizon_years": 1,
+      "risk_tolerance": "growth",
+      "target_annual_return_pct": 10,
+      "liquidity_need": "none"
+    },
+    "created_at": "2026-03-04T23:50:27.785198+00:00"
+  },
+  {
+    "user_id": "6993ded4-4fca-4961-b7c1-0e25887b65a9",
+    "email": "hany.elhussein@example.com",
+    "phone": "+201151396871",
+    "full_name": "Hany El-Hussein",
+    "role": "investor",
+    "kyc_status": "verified",
+    "investor_classification": "accredited",
+    "risk_profile_json": {
+      "horizon_years": 7,
+      "risk_tolerance": "conservative",
+      "target_annual_return_pct": 8,
+      "liquidity_need": "low"
+    },
+    "created_at": "2025-09-01T23:50:27.785309+00:00"
+  },
+  {
+    "user_id": "bf185980-2f98-4aa3-81a5-0b891ec9514d",
+    "email": "sameh.elkhouly@example.com",
+    "phone": "+201052486893",
+    "full_name": "Sameh El-Khouly",
+    "role": "investor",
+    "kyc_status": "verified",
+    "investor_classification": "retail",
+    "risk_profile_json": {
+      "horizon_years": 7,
+      "risk_tolerance": "aggressive",
+      "target_annual_return_pct": 6,
+      "liquidity_need": "medium"
+    },
+    "created_at": "2025-01-21T23:50:27.785419+00:00"
+  },
+  {
+    "user_id": "c3222166-6ced-48d4-9bce-c880c96582f4",
+    "email": "omar.abdelfattah@example.com",
+    "phone": "+201474852711",
+    "full_name": "Omar Abdel-Fattah",
+    "role": "investor",
+    "kyc_status": "verified",
+    "investor_classification": "retail",
+    "risk_profile_json": {
+      "horizon_years": 5,
+      "risk_tolerance": "balanced",
+      "target_annual_return_pct": 8,
+      "liquidity_need": "medium"
+    },
+    "created_at": "2024-09-02T23:50:27.785526+00:00"
+  },
+  {
+    "user_id": "96aa946c-6bae-4f71-bd3a-86f3fffc498b",
+    "email": "hussein.abdelrahman@example.com",
+    "phone": "+201750904009",
+    "full_name": "Hussein Abdel-Rahman",
+    "role": "investor",
+    "kyc_status": "verified",
+    "investor_classification": "retail",
+    "risk_profile_json": {
+      "horizon_years": 10,
+      "risk_tolerance": "balanced",
+      "target_annual_return_pct": 6,
+      "liquidity_need": "medium"
+    },
+    "created_at": "2024-11-19T23:50:27.785633+00:00"
+  },
+  {
+    "user_id": "90b5cf5d-25f2-4ca7-8e90-88845decc3ba",
+    "email": "rania.abdelfattah@example.com",
+    "phone": "+201226321712",
+    "full_name": "Rania Abdel-Fattah",
+    "role": "investor",
+    "kyc_status": "verified",
+    "investor_classification": "retail",
+    "risk_profile_json": {
+      "horizon_years": 7,
+      "risk_tolerance": "aggressive",
+      "target_annual_return_pct": 15,
+      "liquidity_need": "low"
+    },
+    "created_at": "2026-01-01T23:50:27.785741+00:00"
+  },
+  {
+    "user_id": "285734a3-6c4b-4a4b-9f09-73e6e957f4db",
+    "email": "sherif.elhussein@example.com",
+    "phone": "+201618340731",
+    "full_name": "Sherif El-Hussein",
+    "role": "investor",
+    "kyc_status": "verified",
+    "investor_classification": "retail",
+    "risk_profile_json": {
+      "horizon_years": 1,
+      "risk_tolerance": "growth",
+      "target_annual_return_pct": 6,
+      "liquidity_need": "low"
+    },
+    "created_at": "2026-03-24T23:50:27.785850+00:00"
+  },
+  {
+    "user_id": "ee60a2c6-6a61-4b4b-aa48-e22e29e00b4d",
+    "email": "heba.hassan@example.com",
+    "phone": "+201672079159",
+    "full_name": "Heba Hassan",
+    "role": "investor",
+    "kyc_status": "verified",
+    "investor_classification": "retail",
+    "risk_profile_json": {
+      "horizon_years": 10,
+      "risk_tolerance": "conservative",
+      "target_annual_return_pct": 15,
+      "liquidity_need": "low"
+    },
+    "created_at": "2025-09-07T23:50:27.785962+00:00"
+  },
+  {
+    "user_id": "a9989e67-bf5c-4f16-8dfe-03a8141888b7",
+    "email": "sara.mansour@example.com",
+    "phone": "+201666533217",
+    "full_name": "Sara Mansour",
+    "role": "investor",
+    "kyc_status": "verified",
+    "investor_classification": "accredited",
+    "risk_profile_json": {
+      "horizon_years": 5,
+      "risk_tolerance": "aggressive",
+      "target_annual_return_pct": 12,
+      "liquidity_need": "medium"
+    },
+    "created_at": "2026-03-19T23:50:27.786069+00:00"
+  }
+]
