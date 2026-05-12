@@ -3,7 +3,9 @@ export default function Footer() {
     <footer className="border-t border-line bg-surface mt-12">
       <div className="container-wide py-8 text-sm text-mute flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
         <div>
-          <div className="font-display text-ink text-base">Keheilan FarmScore Marketplace</div>
+          <div className="font-display text-ink text-base" dir="auto">
+            عم جمعة · FarmScore Marketplace
+          </div>
           <p className="mt-1 max-w-2xl">
             AI-first fractional investment platform for Egyptian farmland. Hackathon prototype.
           </p>

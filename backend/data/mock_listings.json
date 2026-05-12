@@ -1,7 +1,7 @@
 [
   {
-    "id": "75011904-2604-4c00-9906-0ae377ec553a",
-    "landowner_id": "adfd230d-15cc-4d7f-9e7b-cb5a85ae5bf4",
+    "id": "7101a4c7-adc1-42cf-ae73-8d24e26b5bb2",
+    "landowner_id": "2ecd3fec-ec81-4188-a627-62befe647bd5",
     "name": "Beheira Wheat Cooperative #01",
     "description": "Established wheat operation in the Beheira governorate (delta region). 35.0 feddan with 5 years of documented operation. Irrigation: nile canal. Regional average FarmScore: 71. Nile Delta, high fertility. Strong appreciation. Wheat + cotton mix.",
     "governorate": "Beheira",
@@ -30,9 +30,9 @@
       "https://images.unsplash.com/photo-1518977676601-b53f82aba655?w=1600",
       "https://images.unsplash.com/photo-1464226184884-fa280b87c399?w=1600"
     ],
-    "created_at": "2026-03-11T23:50:27.775564+00:00",
-    "published_at": "2026-04-22T23:50:27.775582+00:00",
-    "funding_deadline": "2026-07-09T23:50:27.775590+00:00",
+    "created_at": "2026-03-12T13:46:56.822973+00:00",
+    "published_at": "2026-04-23T13:46:56.822993+00:00",
+    "funding_deadline": "2026-07-10T13:46:56.823001+00:00",
     "feature_vector": {
       "x1_soil_grade": 2.4901218444693187,
       "x2_crop_productivity_idx": 1.4088147189109645,
@@ -52,8 +52,8 @@
     }
   },
   {
-    "id": "dca97d61-600d-4a33-84ff-555f51b576a9",
-    "landowner_id": "488c193b-dd62-4478-816b-2da9cd9c1f0f",
+    "id": "b4a1a455-2291-4714-844e-112a0c927102",
+    "landowner_id": "5cea2373-0d9d-4283-a355-6800b8c3165a",
     "name": "Beheira Cotton Cooperative #02",
     "description": "Established cotton operation in the Beheira governorate (delta region). 31.8 feddan with 18 years of documented operation. Irrigation: nile canal. Regional average FarmScore: 71. Nile Delta, high fertility. Strong appreciation. Wheat + cotton mix.",
     "governorate": "Beheira",
@@ -82,9 +82,9 @@
       "https://images.unsplash.com/photo-1464226184884-fa280b87c399?w=1600",
       "https://images.unsplash.com/photo-1530836369250-ef72a3f5cda8?w=1600"
     ],
-    "created_at": "2025-12-12T23:50:27.775893+00:00",
-    "published_at": "2026-03-04T23:50:27.775905+00:00",
-    "funding_deadline": "2026-06-05T23:50:27.775913+00:00",
+    "created_at": "2025-12-13T13:46:56.823313+00:00",
+    "published_at": "2026-03-05T13:46:56.823325+00:00",
+    "funding_deadline": "2026-06-06T13:46:56.823333+00:00",
     "feature_vector": {
       "x1_soil_grade": 3.8904018946677597,
       "x2_crop_productivity_idx": 0.7356376226816628,
@@ -104,8 +104,8 @@
     }
   },
   {
-    "id": "9e25d1d1-1516-4df0-b126-ed0d5c82cb27",
-    "landowner_id": "42a2c993-67b9-4ac5-a881-df04ca605eb1",
+    "id": "6d3e0993-352a-4041-ad30-43ac6957a2bd",
+    "landowner_id": "706f10e3-18e8-48a4-9a64-e5f7401aa793",
     "name": "Beheira Cotton Fields #03",
     "description": "Established cotton operation in the Beheira governorate (delta region). 58.6 feddan with 8 years of documented operation. Irrigation: nile canal. Regional average FarmScore: 71. Nile Delta, high fertility. Strong appreciation. Wheat + cotton mix.",
     "governorate": "Beheira",
@@ -134,9 +134,9 @@
       "https://images.unsplash.com/photo-1530836369250-ef72a3f5cda8?w=1600",
       "https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?w=1600"
     ],
-    "created_at": "2026-04-20T23:50:27.776184+00:00",
-    "published_at": "2026-03-16T23:50:27.776196+00:00",
-    "funding_deadline": "2026-06-19T23:50:27.776203+00:00",
+    "created_at": "2026-04-21T13:46:56.823672+00:00",
+    "published_at": "2026-03-17T13:46:56.823685+00:00",
+    "funding_deadline": "2026-06-20T13:46:56.823694+00:00",
     "feature_vector": {
       "x1_soil_grade": 4.163163216588489,
       "x2_crop_productivity_idx": 2.455822293418365,
@@ -156,8 +156,8 @@
     }
   },
   {
-    "id": "c89795d5-6ef2-4863-bf99-338b771ea209",
-    "landowner_id": "9794f6c6-cd30-47d6-b171-966ede2495b4",
+    "id": "c11c9175-7607-488a-b873-6323e9f81977",
+    "landowner_id": "81ddb441-049e-4a82-9efb-55f35477cd8b",
     "name": "Kafr El-Sheikh Rice Orchards #04",
     "description": "Established rice operation in the Kafr El-Sheikh governorate (delta region). 8.6 feddan with 2 years of documented operation. Irrigation: nile canal. Regional average FarmScore: 68. Delta, rice belt. Waterlogged risk in low areas.",
     "governorate": "Kafr El-Sheikh",
@@ -184,9 +184,9 @@
       "https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?w=1600",
       "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?w=1600"
     ],
-    "created_at": "2026-05-02T23:50:27.776441+00:00",
-    "published_at": "2026-03-24T23:50:27.776452+00:00",
-    "funding_deadline": "2026-06-18T23:50:27.776459+00:00",
+    "created_at": "2026-05-03T13:46:56.823965+00:00",
+    "published_at": "2026-03-25T13:46:56.823977+00:00",
+    "funding_deadline": "2026-06-19T13:46:56.823985+00:00",
     "feature_vector": {
       "x1_soil_grade": 4.734098848643123,
       "x2_crop_productivity_idx": 1.739976517355799,
@@ -206,8 +206,8 @@
     }
   },
   {
-    "id": "c595566a-1c46-4d9e-94f7-96fc20f9e417",
-    "landowner_id": "0a0ef8fe-76f1-4323-ab90-b421f5a3d9e5",
+    "id": "dea29d9c-880e-4966-b816-d567716d65d4",
+    "landowner_id": "c00b7920-adef-433d-9573-2db2b3aa2280",
     "name": "Kafr El-Sheikh Wheat Plots #05",
     "description": "Established wheat operation in the Kafr El-Sheikh governorate (delta region). 59.1 feddan with 36 years of documented operation. Irrigation: nile canal. Regional average FarmScore: 68. Delta, rice belt. Waterlogged risk in low areas.",
     "governorate": "Kafr El-Sheikh",
@@ -238,9 +238,9 @@
       "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?w=1600",
       "https://images.unsplash.com/photo-1623211089042-c8d61c1c98d4?w=1600"
     ],
-    "created_at": "2026-05-02T23:50:27.776720+00:00",
-    "published_at": "2026-02-23T23:50:27.776732+00:00",
-    "funding_deadline": "2026-07-23T23:50:27.776739+00:00",
+    "created_at": "2026-05-03T13:46:56.824269+00:00",
+    "published_at": "2026-02-24T13:46:56.824281+00:00",
+    "funding_deadline": "2026-07-24T13:46:56.824289+00:00",
     "feature_vector": {
       "x1_soil_grade": 3.9418753437761715,
       "x2_crop_productivity_idx": 1.9936760986320015,
@@ -260,8 +260,8 @@
     }
   },
   {
-    "id": "2c2150b1-d839-4fc4-8203-b4c9881584d8",
-    "landowner_id": "c42b630c-b1d1-4559-8579-dda037b26f92",
+    "id": "c002e148-52c8-443b-92b3-9ea19559345c",
+    "landowner_id": "8dbaf3eb-1769-4b47-9cc4-1db60aa7ab94",
     "name": "Kafr El-Sheikh Wheat Pivot #06",
     "description": "Established wheat operation in the Kafr El-Sheikh governorate (delta region). 105.0 feddan with 5 years of documented operation. Irrigation: nile canal. Regional average FarmScore: 68. Delta, rice belt. Waterlogged risk in low areas.",
     "governorate": "Kafr El-Sheikh",
@@ -288,9 +288,9 @@
       "https://images.unsplash.com/photo-1623211089042-c8d61c1c98d4?w=1600",
       "https://images.unsplash.com/photo-1542838132-92c53300491e?w=1600"
     ],
-    "created_at": "2026-03-31T23:50:27.776970+00:00",
-    "published_at": "2026-03-30T23:50:27.776981+00:00",
-    "funding_deadline": "2026-06-28T23:50:27.776988+00:00",
+    "created_at": "2026-04-01T13:46:56.824575+00:00",
+    "published_at": "2026-03-31T13:46:56.824588+00:00",
+    "funding_deadline": "2026-06-29T13:46:56.824595+00:00",
     "feature_vector": {
       "x1_soil_grade": 2.9071867764734223,
       "x2_crop_productivity_idx": 1.974433064320245,
@@ -310,8 +310,8 @@
     }
   },
   {
-    "id": "f193e604-9b27-4516-9037-c3f5549dfc89",
-    "landowner_id": "6a78a7b0-1dc4-485e-b425-4a6ea48e3dff",
+    "id": "6ac66b93-6f72-4e65-8c32-15f3e0efb67a",
+    "landowner_id": "2f937de5-a528-4ecb-9029-75719c14f316",
     "name": "Fayyum Vegetables Estate #07",
     "description": "Established vegetables operation in the Fayyum governorate (valley region). 5.0 feddan with 8 years of documented operation. Irrigation: nile canal. Regional average FarmScore: 63. Depression oasis. Diverse cropping. Citrus exports.",
     "governorate": "Fayyum",
@@ -343,9 +343,9 @@
       "https://images.unsplash.com/photo-1542838132-92c53300491e?w=1600",
       "https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1600"
     ],
-    "created_at": "2026-04-23T23:50:27.777249+00:00",
-    "published_at": "2026-02-16T23:50:27.777260+00:00",
-    "funding_deadline": "2026-06-12T23:50:27.777267+00:00",
+    "created_at": "2026-04-24T13:46:56.824883+00:00",
+    "published_at": "2026-02-17T13:46:56.824894+00:00",
+    "funding_deadline": "2026-06-13T13:46:56.824901+00:00",
     "feature_vector": {
       "x1_soil_grade": 2.022638810880451,
       "x2_crop_productivity_idx": 0.9841035565341193,
@@ -365,8 +365,8 @@
     }
   },
   {
-    "id": "ff0f94f6-35a3-4a9b-aa4c-98d6e22d68e7",
-    "landowner_id": "5d09819c-da1d-4b07-bbaf-0b2747004f50",
+    "id": "16b7076a-8096-4420-bfdc-c30d8523782f",
+    "landowner_id": "c06c4575-be29-447d-9e30-f7743d613a0f",
     "name": "Fayyum Olives Orchards",
     "description": "Established olives operation in the Fayyum governorate (valley region). 7.1 feddan with 11 years of documented operation. Irrigation: nile canal. Regional average FarmScore: 63. Depression oasis. Diverse cropping. Citrus exports.",
     "governorate": "Fayyum",
@@ -396,9 +396,9 @@
       "https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1600",
       "https://images.unsplash.com/photo-1518977676601-b53f82aba655?w=1600"
     ],
-    "created_at": "2026-02-16T23:50:27.777595+00:00",
-    "published_at": "2026-05-05T23:50:27.777606+00:00",
-    "funding_deadline": "2026-06-12T23:50:27.777613+00:00",
+    "created_at": "2026-02-17T13:46:56.825263+00:00",
+    "published_at": "2026-05-06T13:46:56.825278+00:00",
+    "funding_deadline": "2026-06-13T13:46:56.825286+00:00",
     "feature_vector": {
       "x1_soil_grade": 4.156367899896323,
       "x2_crop_productivity_idx": 2.0630350641646285,
@@ -418,8 +418,8 @@
     }
   },
   {
-    "id": "a542e67e-63ab-44d3-844c-9b1e5c6f8beb",
-    "landowner_id": "69d817a2-0cc1-4000-a117-355b97009f6f",
+    "id": "2f7dfe33-0537-4e35-a169-1001ce524157",
+    "landowner_id": "be1772fd-fdde-4853-a98c-2aa37bb2e924",
     "name": "Minya Maize Plots #09",
     "description": "Established maize operation in the Minya governorate (valley region). 23.9 feddan with 6 years of documented operation. Irrigation: nile canal. Regional average FarmScore: 58. Upper Egypt, canal irrigation. Sugarcane processing nearby.",
     "governorate": "Minya",
@@ -446,9 +446,9 @@
       "https://images.unsplash.com/photo-1518977676601-b53f82aba655?w=1600",
       "https://images.unsplash.com/photo-1464226184884-fa280b87c399?w=1600"
     ],
-    "created_at": "2026-05-04T23:50:27.777844+00:00",
-    "published_at": "2026-03-10T23:50:27.777855+00:00",
-    "funding_deadline": "2026-06-26T23:50:27.777862+00:00",
+    "created_at": "2026-05-05T13:46:56.825585+00:00",
+    "published_at": "2026-03-11T13:46:56.825598+00:00",
+    "funding_deadline": "2026-06-27T13:46:56.825606+00:00",
     "feature_vector": {
       "x1_soil_grade": 2.845676788536581,
       "x2_crop_productivity_idx": 5.0,
@@ -468,8 +468,8 @@
     }
   },
   {
-    "id": "352a6e15-b365-4c72-8f07-4135df6bc0ed",
-    "landowner_id": "032a9e18-c435-4c43-a06d-358835f957cf",
+    "id": "f30f83ac-cf92-4e60-bb7c-1798ea2d942c",
+    "landowner_id": "5fb1d6f3-dc6b-452b-8331-8a7d010ab3e9",
     "name": "Minya Wheat Orchards #10",
     "description": "Established wheat operation in the Minya governorate (valley region). 17.5 feddan with 30 years of documented operation. Irrigation: nile canal. Regional average FarmScore: 58. Upper Egypt, canal irrigation. Sugarcane processing nearby.",
     "governorate": "Minya",
@@ -500,9 +500,9 @@
       "https://images.unsplash.com/photo-1464226184884-fa280b87c399?w=1600",
       "https://images.unsplash.com/photo-1530836369250-ef72a3f5cda8?w=1600"
     ],
-    "created_at": "2025-11-26T23:50:27.778117+00:00",
-    "published_at": "2026-03-16T23:50:27.778128+00:00",
-    "funding_deadline": "2026-08-07T23:50:27.778135+00:00",
+    "created_at": "2025-11-27T13:46:56.825908+00:00",
+    "published_at": "2026-03-17T13:46:56.825919+00:00",
+    "funding_deadline": "2026-08-08T13:46:56.825926+00:00",
     "feature_vector": {
       "x1_soil_grade": 3.1402145966293427,
       "x2_crop_productivity_idx": 5.0,
@@ -522,8 +522,8 @@
     }
   },
   {
-    "id": "5075dc94-4e21-485d-9ad5-9d52a84ef587",
-    "landowner_id": "61eab9f2-1234-40a4-bedb-2276ba5b119e",
+    "id": "6031cfe5-05c4-4147-8a15-52654a7d7bf3",
+    "landowner_id": "7db66e5d-c5ac-4968-b4c5-d2045d5b4485",
     "name": "Sharqia Maize Plots #11",
     "description": "Established maize operation in the Sharqia governorate (delta region). 44.5 feddan with 19 years of documented operation. Irrigation: nile canal. Regional average FarmScore: 65. Eastern Delta. Historical cotton heartland.",
     "governorate": "Sharqia",
@@ -555,9 +555,9 @@
       "https://images.unsplash.com/photo-1530836369250-ef72a3f5cda8?w=1600",
       "https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?w=1600"
     ],
-    "created_at": "2026-04-16T23:50:27.778394+00:00",
-    "published_at": "2026-02-11T23:50:27.778405+00:00",
-    "funding_deadline": "2026-06-10T23:50:27.778412+00:00",
+    "created_at": "2026-04-17T13:46:56.826203+00:00",
+    "published_at": "2026-02-12T13:46:56.826214+00:00",
+    "funding_deadline": "2026-06-11T13:46:56.826221+00:00",
     "feature_vector": {
       "x1_soil_grade": 3.05420496309356,
       "x2_crop_productivity_idx": 1.608229542024263,
@@ -577,8 +577,8 @@
     }
   },
   {
-    "id": "1cc801a5-8668-4515-b8d5-914d6fa68aa0",
-    "landowner_id": "5c0d2f07-0a03-44ab-b5dc-f58fd1a3a138",
+    "id": "0d458230-13d6-4566-8b66-c60ac0094827",
+    "landowner_id": "53911c1d-2625-4786-9d3d-f6756a9fdc53",
     "name": "Sharqia Maize Orchards #12",
     "description": "Established maize operation in the Sharqia governorate (delta region). 66.7 feddan with 2 years of documented operation. Irrigation: nile canal. Regional average FarmScore: 65. Eastern Delta. Historical cotton heartland.",
     "governorate": "Sharqia",
@@ -607,9 +607,9 @@
       "https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?w=1600",
       "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?w=1600"
     ],
-    "created_at": "2026-02-19T23:50:27.778672+00:00",
-    "published_at": "2026-04-24T23:50:27.778684+00:00",
-    "funding_deadline": "2026-06-08T23:50:27.778690+00:00",
+    "created_at": "2026-02-20T13:46:56.826496+00:00",
+    "published_at": "2026-04-25T13:46:56.826508+00:00",
+    "funding_deadline": "2026-06-09T13:46:56.826515+00:00",
     "feature_vector": {
       "x1_soil_grade": 3.079423015395016,
       "x2_crop_productivity_idx": 2.048245156288737,
@@ -629,8 +629,8 @@
     }
   },
   {
-    "id": "b98106c9-bb75-470e-871c-58fae85506a7",
-    "landowner_id": "813fdb47-35e4-4e90-9d09-7d809921f8d6",
+    "id": "43b48198-004d-495d-bb98-e4cb2bb9fbde",
+    "landowner_id": "c3768a7f-a43c-4c49-8efa-2cb85851e86b",
     "name": "Sohag Sorghum Fields #13",
     "description": "Established sorghum operation in the Sohag governorate (valley region). 58.7 feddan with 17 years of documented operation. Irrigation: nile canal. Regional average FarmScore: 52. Upper Egypt, limited water in summer. Lower scores.",
     "governorate": "Sohag",
@@ -660,9 +660,9 @@
       "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?w=1600",
       "https://images.unsplash.com/photo-1623211089042-c8d61c1c98d4?w=1600"
     ],
-    "created_at": "2026-04-17T23:50:27.778947+00:00",
-    "published_at": "2026-04-22T23:50:27.778959+00:00",
-    "funding_deadline": "2026-06-22T23:50:27.778965+00:00",
+    "created_at": "2026-04-18T13:46:56.826787+00:00",
+    "published_at": "2026-04-23T13:46:56.826798+00:00",
+    "funding_deadline": "2026-06-23T13:46:56.826805+00:00",
     "feature_vector": {
       "x1_soil_grade": 2.953190087546821,
       "x2_crop_productivity_idx": 2.8613905831521906,
@@ -682,8 +682,8 @@
     }
   },
   {
-    "id": "bc0ce98a-1334-4a84-b418-e2c3072553fe",
-    "landowner_id": "6d83644e-f25e-408a-a520-7fbb37491f0c",
+    "id": "ed7fb7be-f5c8-4670-9770-55b4d2ae0df1",
+    "landowner_id": "23578355-9a54-490f-8461-d2f1a7960e8d",
     "name": "Assiut Wheat Grove #14",
     "description": "Established wheat operation in the Assiut governorate (valley region). 37.0 feddan with 3 years of documented operation. Irrigation: nile canal. Regional average FarmScore: 55. Upper Egypt. Sugarcane + clover rotation.",
     "governorate": "Assiut",
@@ -715,9 +715,9 @@
       "https://images.unsplash.com/photo-1623211089042-c8d61c1c98d4?w=1600",
       "https://images.unsplash.com/photo-1542838132-92c53300491e?w=1600"
     ],
-    "created_at": "2025-12-03T23:50:27.779223+00:00",
-    "published_at": "2026-04-25T23:50:27.779233+00:00",
-    "funding_deadline": "2026-06-22T23:50:27.779240+00:00",
+    "created_at": "2025-12-04T13:46:56.827075+00:00",
+    "published_at": "2026-04-26T13:46:56.827086+00:00",
+    "funding_deadline": "2026-06-23T13:46:56.827093+00:00",
     "feature_vector": {
       "x1_soil_grade": 2.5658980522838717,
       "x2_crop_productivity_idx": 5.0,
@@ -737,8 +737,8 @@
     }
   },
   {
-    "id": "88cc9d50-da49-49a3-9b94-bddb9f24b6b8",
-    "landowner_id": "afee3947-ffe3-4728-bde0-9062f662edb2",
+    "id": "f9655d6f-0c1a-4c4f-b2c3-7ea5169e82a8",
+    "landowner_id": "8559f9ea-2352-473f-9858-ca635452904f",
     "name": "New Valley Dates Orchards",
     "description": "Established dates operation in the New Valley governorate (reclaimed_desert region). 17.3 feddan with 11 years of documented operation. Irrigation: groundwater. Regional average FarmScore: 44. Desert reclamation (Toshka). High groundwater risk, low data confidence, lower scores but appreciation upside.",
     "governorate": "New Valley",
@@ -769,9 +769,9 @@
       "https://images.unsplash.com/photo-1542838132-92c53300491e?w=1600",
       "https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1600"
     ],
-    "created_at": "2025-11-24T23:50:27.779502+00:00",
-    "published_at": "2026-03-01T23:50:27.779512+00:00",
-    "funding_deadline": "2026-06-15T23:50:27.779519+00:00",
+    "created_at": "2025-11-25T13:46:56.827417+00:00",
+    "published_at": "2026-03-02T13:46:56.827431+00:00",
+    "funding_deadline": "2026-06-16T13:46:56.827465+00:00",
     "feature_vector": {
       "x1_soil_grade": 3.3872676372668833,
       "x2_crop_productivity_idx": 3.2135777854099405,
@@ -791,8 +791,8 @@
     }
   },
   {
-    "id": "2151a406-52c7-4748-974f-4f85e9a9dda2",
-    "landowner_id": "e2da6ea5-e90a-40dd-89ba-18198a024d17",
+    "id": "c7f6cdb4-a4bb-47ac-81a8-b8a2c79f2b27",
+    "landowner_id": "aed5b61e-694a-4fc2-9728-513e20dfc378",
     "name": "Suez Canal Zone Mixed Cooperative #16",
     "description": "Established mixed operation in the Suez Canal Zone governorate (reclaimed_desert region). 14.1 feddan with 5 years of documented operation. Irrigation: mixed. Regional average FarmScore: 48. Reclaimed land, newer. Logistics advantage (port proximity). Higher appreciation.",
     "governorate": "Suez Canal Zone",
@@ -824,9 +824,9 @@
       "https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1600",
       "https://images.unsplash.com/photo-1518977676601-b53f82aba655?w=1600"
     ],
-    "created_at": "2025-12-16T23:50:27.779775+00:00",
-    "published_at": "2026-02-18T23:50:27.779786+00:00",
-    "funding_deadline": "2026-08-05T23:50:27.779793+00:00",
+    "created_at": "2025-12-17T13:46:56.827897+00:00",
+    "published_at": "2026-02-19T13:46:56.827910+00:00",
+    "funding_deadline": "2026-08-06T13:46:56.827917+00:00",
     "feature_vector": {
       "x1_soil_grade": 3.2755182899835384,
       "x2_crop_productivity_idx": 1.73746148643624,
@@ -846,8 +846,8 @@
     }
   },
   {
-    "id": "b231184a-ac3a-4571-9acd-6546c854d76b",
-    "landowner_id": "e5d09605-4886-4871-85d1-2b371c65226a",
+    "id": "d5acf5b6-24ac-4131-91b7-5ff27fe15bee",
+    "landowner_id": "363ad760-08df-4f9a-96d1-3c3111ed30d0",
     "name": "Assiut Sugarcane Fields #17",
     "description": "Established sugarcane operation in the Assiut governorate (valley region). 18.1 feddan with 10 years of documented operation. Irrigation: nile canal. Regional average FarmScore: 55. Upper Egypt. Sugarcane + clover rotation.",
     "governorate": "Assiut",
@@ -877,9 +877,9 @@
       "https://images.unsplash.com/photo-1518977676601-b53f82aba655?w=1600",
       "https://images.unsplash.com/photo-1464226184884-fa280b87c399?w=1600"
     ],
-    "created_at": "2026-01-24T23:50:27.780046+00:00",
-    "published_at": "2026-03-05T23:50:27.780057+00:00",
-    "funding_deadline": "2026-07-29T23:50:27.780064+00:00",
+    "created_at": "2026-01-25T13:46:56.828402+00:00",
+    "published_at": "2026-03-06T13:46:56.828415+00:00",
+    "funding_deadline": "2026-07-30T13:46:56.828423+00:00",
     "feature_vector": {
       "x1_soil_grade": 3.065197560176407,
       "x2_crop_productivity_idx": 5.0,
@@ -899,8 +899,8 @@
     }
   },
   {
-    "id": "76cab96d-035c-407c-add6-0cac664f3617",
-    "landowner_id": "46aca5fc-4467-45ef-8230-579479d6a789",
+    "id": "8c3d1401-ba67-4e1e-9834-84b88c8789db",
+    "landowner_id": "509e3396-4dd7-455b-8571-f6b2e6edbdc2",
     "name": "New Valley Olives Orchards",
     "description": "Established olives operation in the New Valley governorate (reclaimed_desert region). 24.6 feddan with 20 years of documented operation. Irrigation: groundwater. Regional average FarmScore: 44. Desert reclamation (Toshka). High groundwater risk, low data confidence, lower scores but appreciation upside.",
     "governorate": "New Valley",
@@ -927,9 +927,9 @@
       "https://images.unsplash.com/photo-1464226184884-fa280b87c399?w=1600",
       "https://images.unsplash.com/photo-1530836369250-ef72a3f5cda8?w=1600"
     ],
-    "created_at": "2026-04-04T23:50:27.780292+00:00",
-    "published_at": "2026-02-14T23:50:27.780302+00:00",
-    "funding_deadline": "2026-06-09T23:50:27.780309+00:00",
+    "created_at": "2026-04-05T13:46:56.828690+00:00",
+    "published_at": "2026-02-15T13:46:56.828702+00:00",
+    "funding_deadline": "2026-06-10T13:46:56.828709+00:00",
     "feature_vector": {
       "x1_soil_grade": 2.9783785952994055,
       "x2_crop_productivity_idx": 2.1692418493683765,
@@ -949,8 +949,8 @@
     }
   },
   {
-    "id": "6efea85d-9b66-44f0-b251-d330b6bdb783",
-    "landowner_id": "845ddd3a-5ed4-4063-bfc5-2a604cc83d04",
+    "id": "e348f4c3-1a3c-4d37-9216-c968eca45d39",
+    "landowner_id": "6cc5fffb-220f-41f5-a5e6-b06504fd6a74",
     "name": "Fayyum Citrus Orchards",
     "description": "Established citrus operation in the Fayyum governorate (valley region). 24.5 feddan with 14 years of documented operation. Irrigation: nile canal. Regional average FarmScore: 63. Depression oasis. Diverse cropping. Citrus exports.",
     "governorate": "Fayyum",
@@ -977,9 +977,9 @@
       "https://images.unsplash.com/photo-1530836369250-ef72a3f5cda8?w=1600",
       "https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?w=1600"
     ],
-    "created_at": "2026-04-23T23:50:27.780533+00:00",
-    "published_at": "2026-04-04T23:50:27.780544+00:00",
-    "funding_deadline": "2026-06-27T23:50:27.780551+00:00",
+    "created_at": "2026-04-24T13:46:56.828953+00:00",
+    "published_at": "2026-04-05T13:46:56.828979+00:00",
+    "funding_deadline": "2026-06-28T13:46:56.828988+00:00",
     "feature_vector": {
       "x1_soil_grade": 3.280411287366708,
       "x2_crop_productivity_idx": 1.3723380612461873,
@@ -999,8 +999,8 @@
     }
   },
   {
-    "id": "5967f494-b0f2-4c66-b33c-32f1064945bd",
-    "landowner_id": "67ca76d1-45c8-4489-a9c4-fda1c24867f3",
+    "id": "457a6cfc-ce84-42d6-8323-45bcfca9303c",
+    "landowner_id": "84167e82-3fe2-4b63-a4af-9216d836c7c0",
     "name": "Kafr El-Sheikh Rice Fields #20",
     "description": "Established rice operation in the Kafr El-Sheikh governorate (delta region). 10.3 feddan with 3 years of documented operation. Irrigation: nile canal. Regional average FarmScore: 68. Delta, rice belt. Waterlogged risk in low areas.",
     "governorate": "Kafr El-Sheikh",
@@ -1031,9 +1031,9 @@
       "https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?w=1600",
       "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?w=1600"
     ],
-    "created_at": "2026-03-13T23:50:27.780805+00:00",
-    "published_at": "2026-04-28T23:50:27.780816+00:00",
-    "funding_deadline": "2026-06-23T23:50:27.780823+00:00",
+    "created_at": "2026-03-14T13:46:56.829292+00:00",
+    "published_at": "2026-04-29T13:46:56.829304+00:00",
+    "funding_deadline": "2026-06-24T13:46:56.829311+00:00",
     "feature_vector": {
       "x1_soil_grade": 2.6075900530955236,
       "x2_crop_productivity_idx": 2.2078790508921404,

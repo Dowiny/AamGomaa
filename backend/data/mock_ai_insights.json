@@ -108,5 +108,110 @@
     "listing_id": "75011904-2604-4c00-9906-0ae377ec553a",
     "doc_hash": "no_docs",
     "generated_at": "2026-05-11T23:52:10.935603+00:00"
+  },
+  {
+    "module": "thesis",
+    "content_json": {
+      "text": "We recommend investing in Kafr El-Sheikh Rice Fields #20 for its primary strengths in stable water supply, favorable climate, and high legal security, which support a moderate-risk investment opportunity. However, key risk factors include the relatively low composite FarmScore and high variability in projected yields, necessitating careful management and contingency planning. This investment suits experienced agricultural investors seeking a moderate-risk opportunity with potential for long-term appreciation, particularly those with expertise in rice cultivation and familiarity with the Egyptian market."
+    },
+    "llm_provider": "groq",
+    "llm_model": "llama-3.1-8b-instant",
+    "prompt_version": "v0.1",
+    "listing_id": "e865eea4-5570-4ec6-aa8a-28ad2e89d56e",
+    "doc_hash": "no_docs",
+    "generated_at": "2026-05-12T13:35:58.505387+00:00"
+  },
+  {
+    "module": "red_flags",
+    "content_json": {
+      "flags": [
+        {
+          "flag": "yield_decline",
+          "severity": "medium",
+          "detail": "The projected yield range (7.5-12.45) indicates a potential for yield decline, which may impact the investment's profitability."
+        },
+        {
+          "flag": "scoring_anomaly",
+          "severity": "high",
+          "detail": "The composite score (66.32) is significantly lower than the average, indicating potential issues with the farm's performance or documentation."
+        },
+        {
+          "flag": "water_access_uncertainty",
+          "severity": "low",
+          "detail": "While the water score is high (75.43), the lack of explicit information about water access may indicate uncertainty or potential risks."
+        },
+        {
+          "flag": "lease_term_unusual",
+          "severity": "low",
+          "detail": "The current annual lease (EGP 186,000) may be unusually high compared to the asking price (EGP 1,864,300), potentially indicating a complex or unfavorable lease agreement."
+        }
+      ]
+    },
+    "llm_provider": "groq",
+    "llm_model": "llama-3.1-8b-instant",
+    "prompt_version": "v0.1",
+    "listing_id": "e865eea4-5570-4ec6-aa8a-28ad2e89d56e",
+    "doc_hash": "no_docs",
+    "generated_at": "2026-05-12T13:36:00.340583+00:00"
+  },
+  {
+    "module": "comparables",
+    "content_json": {
+      "text": "The listing \"Kafr El-Sheikh Rice Fields #20\" is fairly priced relative to its peers, with an asking price per feddan of 181,000 EGP being slightly lower than the comparable listing \"Kafr El-Sheikh Rice Orchards #04\" at 182,000 EGP. However, its overall FarmScore of 66.32 is below-average compared to the average FarmScore of the comparable listings. The listing's yield history is not provided, but its current annual lease of 186,000 EGP suggests a stable income stream.",
+      "comps": [
+        {
+          "name": "Kafr El-Sheikh Rice Orchards #04",
+          "governorate": "Kafr El-Sheikh",
+          "primary_crop": "rice",
+          "land_size_feddan": 8.6,
+          "asking_price_egp_per_feddan": 182000
+        },
+        {
+          "name": "Kafr El-Sheikh Wheat Plots #05",
+          "governorate": "Kafr El-Sheikh",
+          "primary_crop": "wheat",
+          "land_size_feddan": 59.1,
+          "asking_price_egp_per_feddan": 149000
+        },
+        {
+          "name": "Kafr El-Sheikh Wheat Pivot #06",
+          "governorate": "Kafr El-Sheikh",
+          "primary_crop": "wheat",
+          "land_size_feddan": 105.0,
+          "asking_price_egp_per_feddan": 71000
+        }
+      ]
+    },
+    "llm_provider": "groq",
+    "llm_model": "llama-3.1-8b-instant",
+    "prompt_version": "v0.1",
+    "listing_id": "e865eea4-5570-4ec6-aa8a-28ad2e89d56e",
+    "doc_hash": "no_docs",
+    "generated_at": "2026-05-12T13:36:01.621094+00:00"
+  },
+  {
+    "module": "recommendations",
+    "content_json": {
+      "recommendations": [
+        {
+          "recommendation": "Provide a detailed soil map (D5_soil_map) to showcase the land's soil quality and fertility.",
+          "impact": "This is expected to increase the soil sub-score by 10-15 points, improving investor confidence in the land's productivity."
+        },
+        {
+          "recommendation": "Conduct a property survey (D4_property_survey) to accurately determine the land's boundaries and size.",
+          "impact": "This is expected to increase the document completeness to 68-70%, reducing investor concerns about the land's ownership and boundaries."
+        },
+        {
+          "recommendation": "Obtain a yield history report (D6_yield_history) to demonstrate the land's past productivity and potential for future growth.",
+          "impact": "This is expected to increase the yield sub-score by 8-12 points, making the land more attractive to investors seeking a stable and profitable investment opportunity."
+        }
+      ]
+    },
+    "llm_provider": "groq",
+    "llm_model": "llama-3.1-8b-instant",
+    "prompt_version": "v0.1",
+    "listing_id": "e865eea4-5570-4ec6-aa8a-28ad2e89d56e",
+    "doc_hash": "no_docs",
+    "generated_at": "2026-05-12T13:36:02.823124+00:00"
   }
 ]

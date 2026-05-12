@@ -1,6 +1,6 @@
 [
   {
-    "listing_id": "75011904-2604-4c00-9906-0ae377ec553a",
+    "listing_id": "7101a4c7-adc1-42cf-ae73-8d24e26b5bb2",
     "composite_score": 62.07,
     "score_std_dev": 6.1,
     "sub_score_soil": 33.03,
@@ -35,10 +35,10 @@
       "x15_crop_diversity": 1.0
     },
     "model_version": "v0.1-mock",
-    "scored_at": "2026-05-11T23:50:27.781130+00:00"
+    "scored_at": "2026-05-12T13:46:56.829592+00:00"
   },
   {
-    "listing_id": "dca97d61-600d-4a33-84ff-555f51b576a9",
+    "listing_id": "b4a1a455-2291-4714-844e-112a0c927102",
     "composite_score": 66.73,
     "score_std_dev": 6.5,
     "sub_score_soil": 43.68,
@@ -73,10 +73,10 @@
       "x15_crop_diversity": 2.0
     },
     "model_version": "v0.1-mock",
-    "scored_at": "2026-05-11T23:50:27.781214+00:00"
+    "scored_at": "2026-05-12T13:46:56.829674+00:00"
   },
   {
-    "listing_id": "9e25d1d1-1516-4df0-b126-ed0d5c82cb27",
+    "listing_id": "6d3e0993-352a-4041-ad30-43ac6957a2bd",
     "composite_score": 74.35,
     "score_std_dev": 5.46,
     "sub_score_soil": 66.69,
@@ -111,10 +111,10 @@
       "x15_crop_diversity": 2.0
     },
     "model_version": "v0.1-mock",
-    "scored_at": "2026-05-11T23:50:27.781290+00:00"
+    "scored_at": "2026-05-12T13:46:56.829750+00:00"
   },
   {
-    "listing_id": "c89795d5-6ef2-4863-bf99-338b771ea209",
+    "listing_id": "c11c9175-7607-488a-b873-6323e9f81977",
     "composite_score": 72.98,
     "score_std_dev": 4.34,
     "sub_score_soil": 67.11,
@@ -149,10 +149,10 @@
       "x15_crop_diversity": 1.0
     },
     "model_version": "v0.1-mock",
-    "scored_at": "2026-05-11T23:50:27.781364+00:00"
+    "scored_at": "2026-05-12T13:46:56.829821+00:00"
   },
   {
-    "listing_id": "c595566a-1c46-4d9e-94f7-96fc20f9e417",
+    "listing_id": "dea29d9c-880e-4966-b816-d567716d65d4",
     "composite_score": 71.85,
     "score_std_dev": 5.86,
     "sub_score_soil": 62.21,
@@ -187,10 +187,10 @@
       "x15_crop_diversity": 3.0
     },
     "model_version": "v0.1-mock",
-    "scored_at": "2026-05-11T23:50:27.781436+00:00"
+    "scored_at": "2026-05-12T13:46:56.829894+00:00"
   },
   {
-    "listing_id": "2c2150b1-d839-4fc4-8203-b4c9881584d8",
+    "listing_id": "c002e148-52c8-443b-92b3-9ea19559345c",
     "composite_score": 68.82,
     "score_std_dev": 4.39,
     "sub_score_soil": 47.81,
@@ -225,10 +225,10 @@
       "x15_crop_diversity": 1.0
     },
     "model_version": "v0.1-mock",
-    "scored_at": "2026-05-11T23:50:27.781507+00:00"
+    "scored_at": "2026-05-12T13:46:56.829965+00:00"
   },
   {
-    "listing_id": "f193e604-9b27-4516-9037-c3f5549dfc89",
+    "listing_id": "6ac66b93-6f72-4e65-8c32-15f3e0efb67a",
     "composite_score": 54.93,
     "score_std_dev": 4.62,
     "sub_score_soil": 24.29,
@@ -263,10 +263,10 @@
       "x15_crop_diversity": 4.0
     },
     "model_version": "v0.1-mock",
-    "scored_at": "2026-05-11T23:50:27.781581+00:00"
+    "scored_at": "2026-05-12T13:46:56.830040+00:00"
   },
   {
-    "listing_id": "ff0f94f6-35a3-4a9b-aa4c-98d6e22d68e7",
+    "listing_id": "16b7076a-8096-4420-bfdc-c30d8523782f",
     "composite_score": 70.14,
     "score_std_dev": 3.59,
     "sub_score_soil": 59.43,
@@ -301,10 +301,10 @@
       "x15_crop_diversity": 5.0
     },
     "model_version": "v0.1-mock",
-    "scored_at": "2026-05-11T23:50:27.781655+00:00"
+    "scored_at": "2026-05-12T13:46:56.830113+00:00"
   },
   {
-    "listing_id": "a542e67e-63ab-44d3-844c-9b1e5c6f8beb",
+    "listing_id": "2f7dfe33-0537-4e35-a169-1001ce524157",
     "composite_score": 74.13,
     "score_std_dev": 5.74,
     "sub_score_soil": 66.96,
@@ -339,10 +339,10 @@
       "x15_crop_diversity": 1.0
     },
     "model_version": "v0.1-mock",
-    "scored_at": "2026-05-11T23:50:27.781727+00:00"
+    "scored_at": "2026-05-12T13:46:56.830185+00:00"
   },
   {
-    "listing_id": "352a6e15-b365-4c72-8f07-4135df6bc0ed",
+    "listing_id": "f30f83ac-cf92-4e60-bb7c-1798ea2d942c",
     "composite_score": 70.62,
     "score_std_dev": 4.46,
     "sub_score_soil": 59.73,
@@ -377,10 +377,10 @@
       "x15_crop_diversity": 2.0
     },
     "model_version": "v0.1-mock",
-    "scored_at": "2026-05-11T23:50:27.781801+00:00"
+    "scored_at": "2026-05-12T13:46:56.830260+00:00"
   },
   {
-    "listing_id": "5075dc94-4e21-485d-9ad5-9d52a84ef587",
+    "listing_id": "6031cfe5-05c4-4147-8a15-52654a7d7bf3",
     "composite_score": 64.88,
     "score_std_dev": 3.08,
     "sub_score_soil": 50.06,
@@ -415,10 +415,10 @@
       "x15_crop_diversity": 3.0
     },
     "model_version": "v0.1-mock",
-    "scored_at": "2026-05-11T23:50:27.781875+00:00"
+    "scored_at": "2026-05-12T13:46:56.830333+00:00"
   },
   {
-    "listing_id": "1cc801a5-8668-4515-b8d5-914d6fa68aa0",
+    "listing_id": "0d458230-13d6-4566-8b66-c60ac0094827",
     "composite_score": 63.5,
     "score_std_dev": 6.41,
     "sub_score_soil": 49.38,
@@ -453,10 +453,10 @@
       "x15_crop_diversity": 2.0
     },
     "model_version": "v0.1-mock",
-    "scored_at": "2026-05-11T23:50:27.781959+00:00"
+    "scored_at": "2026-05-12T13:46:56.830403+00:00"
   },
   {
-    "listing_id": "b98106c9-bb75-470e-871c-58fae85506a7",
+    "listing_id": "43b48198-004d-495d-bb98-e4cb2bb9fbde",
     "composite_score": 56.95,
     "score_std_dev": 6.57,
     "sub_score_soil": 54.01,
@@ -491,10 +491,10 @@
       "x15_crop_diversity": 4.0
     },
     "model_version": "v0.1-mock",
-    "scored_at": "2026-05-11T23:50:27.782031+00:00"
+    "scored_at": "2026-05-12T13:46:56.830476+00:00"
   },
   {
-    "listing_id": "bc0ce98a-1334-4a84-b418-e2c3072553fe",
+    "listing_id": "ed7fb7be-f5c8-4670-9770-55b4d2ae0df1",
     "composite_score": 67.41,
     "score_std_dev": 5.49,
     "sub_score_soil": 57.43,
@@ -529,10 +529,10 @@
       "x15_crop_diversity": 3.0
     },
     "model_version": "v0.1-mock",
-    "scored_at": "2026-05-11T23:50:27.782100+00:00"
+    "scored_at": "2026-05-12T13:46:56.830547+00:00"
   },
   {
-    "listing_id": "88cc9d50-da49-49a3-9b94-bddb9f24b6b8",
+    "listing_id": "f9655d6f-0c1a-4c4f-b2c3-7ea5169e82a8",
     "composite_score": 61.1,
     "score_std_dev": 5.43,
     "sub_score_soil": 58.85,
@@ -567,10 +567,10 @@
       "x15_crop_diversity": 4.0
     },
     "model_version": "v0.1-mock",
-    "scored_at": "2026-05-11T23:50:27.782169+00:00"
+    "scored_at": "2026-05-12T13:46:56.830615+00:00"
   },
   {
-    "listing_id": "2151a406-52c7-4748-974f-4f85e9a9dda2",
+    "listing_id": "c7f6cdb4-a4bb-47ac-81a8-b8a2c79f2b27",
     "composite_score": 63.81,
     "score_std_dev": 6.54,
     "sub_score_soil": 41.65,
@@ -605,10 +605,10 @@
       "x15_crop_diversity": 4.0
     },
     "model_version": "v0.1-mock",
-    "scored_at": "2026-05-11T23:50:27.782240+00:00"
+    "scored_at": "2026-05-12T13:46:56.830685+00:00"
   },
   {
-    "listing_id": "b231184a-ac3a-4571-9acd-6546c854d76b",
+    "listing_id": "d5acf5b6-24ac-4131-91b7-5ff27fe15bee",
     "composite_score": 69.55,
     "score_std_dev": 6.11,
     "sub_score_soil": 68.55,
@@ -643,10 +643,10 @@
       "x15_crop_diversity": 3.0
     },
     "model_version": "v0.1-mock",
-    "scored_at": "2026-05-11T23:50:27.782311+00:00"
+    "scored_at": "2026-05-12T13:46:56.830755+00:00"
   },
   {
-    "listing_id": "76cab96d-035c-407c-add6-0cac664f3617",
+    "listing_id": "8c3d1401-ba67-4e1e-9834-84b88c8789db",
     "composite_score": 53.71,
     "score_std_dev": 3.21,
     "sub_score_soil": 40.26,
@@ -681,10 +681,10 @@
       "x15_crop_diversity": 1.0
     },
     "model_version": "v0.1-mock",
-    "scored_at": "2026-05-11T23:50:27.782382+00:00"
+    "scored_at": "2026-05-12T13:46:56.830826+00:00"
   },
   {
-    "listing_id": "6efea85d-9b66-44f0-b251-d330b6bdb783",
+    "listing_id": "e348f4c3-1a3c-4d37-9216-c968eca45d39",
     "composite_score": 56.71,
     "score_std_dev": 6.99,
     "sub_score_soil": 48.07,
@@ -719,10 +719,10 @@
       "x15_crop_diversity": 1.0
     },
     "model_version": "v0.1-mock",
-    "scored_at": "2026-05-11T23:50:27.782450+00:00"
+    "scored_at": "2026-05-12T13:46:56.830894+00:00"
   },
   {
-    "listing_id": "5967f494-b0f2-4c66-b33c-32f1064945bd",
+    "listing_id": "457a6cfc-ce84-42d6-8323-45bcfca9303c",
     "composite_score": 66.32,
     "score_std_dev": 3.92,
     "sub_score_soil": 47.41,
@@ -757,6 +757,6 @@
       "x15_crop_diversity": 4.0
     },
     "model_version": "v0.1-mock",
-    "scored_at": "2026-05-11T23:50:27.782520+00:00"
+    "scored_at": "2026-05-12T13:46:56.830963+00:00"
   }
 ]
